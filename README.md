@@ -49,4 +49,7 @@ In this case, the use of the data is simply helping millions of people arrive wh
 
 When you have the choice: high-speed rail or flying?
 
+![Rail speeds graphic](rail_speeds_graphic.png)
+
+
 Sources: [SNCF](https://www.archives.sncf.com/5748-lexcellence-francaise-de-la-tres-grande-vitesse-ferroviaire/), [Guinness World Records](https://www.guinnessworldrecords.com/world-records/fastest-maglev-train), [China Daily: trains](https://govt.chinadaily.com.cn/s/202610/14/WS6aceee8f498e368550340a82/next-gen-higher-speed-cr450-trains-put-on-fast-track.html), [China Daily: network](https://en.ncsti.gov.cn/Latest/news/202601/t20260106_234405.html), [UIC / Spanish Railway Foundation](https://ffe.es/noticias/noticia.asp?id=1992), [Xinhua](https://www.xinhuanet.com/politics/2012-12/26/c_114163841_2.htm), [Institution of Civil Engineers](https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/high-speed-1-and-st-pancras-station), [The Rail Agenda](https://www.therailagenda.com/p/radio-test-clears-way-for-250-kmh), [European Environment Agency](https://www.eea.europa.eu/en/analysis/publications/rail-and-waterborne-best-for-low-carbon-motorised-transport).
