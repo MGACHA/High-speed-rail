@@ -1,4 +1,4 @@
-"""Create a publication-ready high-speed rail graphic with Matplotlib."""
+# high-speed rail graphic with Matplotlib.
 
 from pathlib import Path
 
